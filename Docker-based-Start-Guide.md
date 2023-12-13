@@ -8,7 +8,11 @@
   $ vim /etc/hosts (아래 내용 추가)
      {{server IP}} cb-dragonfly-kafka cb-dragonfly-influxdb cb-dragonfly-kapacitor
   ```
-- **[서버 config.yaml 설정](https://github.com/cloud-barista/cb-dragonfly/wiki/cb-dragonfly-server-configuration)**
+- **릴리즈별 Config.yaml 문서 참고**
+  * [CB-Dragonfly Server Configuration(~affogato)](cb-dragonfly-server-configuration-affogato)
+  * [CB-Dragonfly Server Configuration(cafelatte)](cb-dragonfly-server-configuration-cafelatte)
+  * [CB-Dragonfly Server Configuration(cortado)](cb-dragonfly-server-configuration-cortado)
+  * [CB-Dragonfly Server Configuration(0.8.0)](cb-dragonfly-server-configuration-0.8.0)
 
 - **멀티클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 실행**
 

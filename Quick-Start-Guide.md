@@ -70,8 +70,11 @@
                 
           $ source setup.env (수정한 setup.env 반영)   
     
-- 서버 config.yaml 설정
-    - Table Of Contents의 릴리즈별 설정 방법 참고
+- 멀티클라우드 모니터링 프레임워크(cb-dragonfly) config.yaml 설정 (릴리즈별 문서 참고)
+  * [CB-Dragonfly Server Configuration(~affogato)](cb-dragonfly-server-configuration-affogato)
+  * [CB-Dragonfly Server Configuration(cafelatte)](cb-dragonfly-server-configuration-cafelatte)
+  * [CB-Dragonfly Server Configuration(cortado)](cb-dragonfly-server-configuration-cortado)
+  * [CB-Dragonfly Server Configuration(0.8.0)](cb-dragonfly-server-configuration-0.8.0)
 
 
 - 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 실행   

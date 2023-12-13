@@ -70,7 +70,8 @@
                 
           $ source setup.env (수정한 setup.env 반영)   
     
-    - [서버 config.yaml 설정](https://github.com/cloud-barista/cb-dragonfly/wiki/cb-dragonfly-server-configuration)
+- 서버 config.yaml 설정
+    - Table Of Contents의 릴리즈별 설정 방법 참고
 
 - 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 실행   
 

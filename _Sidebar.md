@@ -7,6 +7,7 @@
   * [CB-Dragonfly Server Configuration(~affogato)](cb-dragonfly-server-configuration-affogato)
   * [CB-Dragonfly Server Configuration(cafelatte)](cb-dragonfly-server-configuration-cafelatte)
   * [CB-Dragonfly Server Configuration(cortado)](cb-dragonfly-server-configuration-cortado)
+  * [CB-Dragonfly Server Configuration(0.8.0)](cb-dragonfly-server-configuration-0.8.0)
 * [Feature & Usage](feature-and-usage)
 * [User Interface](user-interface)
   * Window Monitoring Agent Installer(until Cappuccino)
